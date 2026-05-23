@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barcelona Luxe — Curated Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo">Barcelona<span class="nav__logo-light">Luxe</span></a>
+      <ul class="nav__links">
+        <li><a href="/">Dashboard</a></li>
+        <li><a href="/sagrada">Sagrada</a></li>
+        <li><a href="/campnou">Camp Nou</a></li>
+        <li><a href="/ub">UB</a></li>
+        <li><a href="/#concierge" class="nav__cta">Concierge</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=1600&q=80" alt="Barcelona skyline" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge">Curated since 2026</div>
+      <p class="hero__subtitle">The Concierge's Guide to</p>
+      <h1 class="hero__title">Barcelona</h1>
+      <p class="hero__desc">An edit of the city's most distinguished landmarks — from Gaud&iacute;'s celestial basilica to the hallowed pitch of Camp Nou and the hallowed halls of its historic university.</p>
+      <a href="#destinations" class="hero__btn">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- Destinations Dashboard -->
+  <section class="section" id="destinations">
+    <div class="section__inner">
+      <div class="section__header">
+        <div class="section__badge">Curated Selection</div>
+        <h2 class="section__title">The Barcelona Edit</h2>
+        <p class="section__subtitle">Three landmark experiences, each a chapter in the city&rsquo;s story. Select one to begin.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <!-- Sagrada Familia Card -->
+        <a href="/sagrada" class="dashboard-card">
+          <div class="dashboard-card__image dashboard-card__image--sagrada">
+            <span class="dashboard-card__category">Architecture</span>
+          </div>
+          <div class="dashboard-card__body">
+            <h3 class="dashboard-card__title">Sagrada Fam&iacute;lia</h3>
+            <p class="dashboard-card__text">Gaud&iacute;&rsquo;s unfinished masterwork — a basilica where stone becomes organic matter, light becomes liturgy, and spires dissolve into the Barcelona sky.</p>
+            <span class="dashboard-card__btn">View Details &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Camp Nou Card -->
+        <a href="/campnou" class="dashboard-card">
+          <div class="dashboard-card__image dashboard-card__image--campnou">
+            <span class="dashboard-card__category">Sport</span>
+          </div>
+          <div class="dashboard-card__body">
+            <h3 class="dashboard-card__title">Spotify Camp Nou</h3>
+            <p class="dashboard-card__text">Europe&rsquo;s largest stadium, sanctuary of FC Barcelona. Where nearly 100,000 voices rise as one and the beautiful game meets its most devoted congregation.</p>
+            <span class="dashboard-card__btn">View Details &rarr;</span>
+          </div>
+        </a>
+
+        <!-- University of Barcelona Card -->
+        <a href="/ub" class="dashboard-card">
+          <div class="dashboard-card__image dashboard-card__image--ub">
+            <span class="dashboard-card__category">Heritage</span>
+          </div>
+          <div class="dashboard-card__body">
+            <h3 class="dashboard-card__title">University of Barcelona</h3>
+            <p class="dashboard-card__text">A neo-Gothic citadel of learning in the heart of the city. For over 150 years, the intellectual crucible of Catalonia and a masterpiece of 19th-century architecture.</p>
+            <span class="dashboard-card__btn">View Details &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Concierge -->
+  <section class="section section--alt" id="concierge">
+    <div class="section__inner">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="about-text__label">Concierge Service</div>
+          <h2 class="about-text__title">Curated for the Discerning Traveller</h2>
+          <p class="about-text__desc">Barcelona Luxe is an independent guide for those who seek more than the surface. Every recommendation has been vetted for cultural significance, architectural merit, and authentic character. We don&rsquo;t do crowds. We don&rsquo;t do queues. We do depth.</p>
+          <p class="about-text__desc" style="margin-top:16px;">Whether you are here for Gaud&iacute;, for football, or for the pursuit of knowledge, let this be your starting point. The rest is up to you.</p>
+        </div>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat__num">1882</div>
+            <div class="about-stat__label">Sagrada foundation</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num">99k</div>
+            <div class="about-stat__label">Camp Nou capacity</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num">1450</div>
+            <div class="about-stat__label">UB origins</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num">3</div>
+            <div class="about-stat__label">Curated experiences</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">Barcelona<span>Luxe</span></div>
+      <p class="footer__tagline">A curated travel guide for the discerning visitor</p>
+      <p class="footer__links">
+        <a href="/">Dashboard</a>
+        <a href="/sagrada">Sagrada</a>
+        <a href="/campnou">Camp Nou</a>
+        <a href="/ub">University</a>
+        <a href="/#concierge">Concierge</a>
+      </p>
+      <p class="footer__copy">&copy; 2026 Barcelona Luxe. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
